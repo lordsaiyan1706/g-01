@@ -222,6 +222,12 @@ def grain_ninepatch():
     ipx[cap + 2, 0] = black
     for y in range(cap - 2, cap + 2):
         ipx[0, y + 1] = black
+    # Content-area lines spanning the full image => zero padding. Without them Android
+    # uses the stretch area as padding and squeezes the widget's contents to a sliver.
+    for x in range(1, w + 1):
+        ipx[x, h + 1] = black
+    for y in range(1, h + 1):
+        ipx[w + 1, y] = black
     out = os.path.join(RES, "drawable-xxhdpi", "chassis_grain.9.png")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     img.save(out)

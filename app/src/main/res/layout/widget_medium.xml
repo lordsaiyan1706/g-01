@@ -9,7 +9,8 @@
         android:layout_width="match_parent"
         android:layout_height="@dimen/body_height"
         android:layout_gravity="center_vertical"
-        android:background="@drawable/chassis">
+        android:background="@drawable/chassis"
+        android:padding="0dp">
 
         <ImageView
             android:layout_width="@dimen/screw_size"
