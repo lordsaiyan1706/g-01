@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keyboard / switch-access focus: orange ring around the socket. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/btn_voice_up" />
+    <item android:left="1dp" android:top="1dp" android:right="1dp" android:bottom="1dp">
+        <shape>
+            <corners android:radius="12dp" />
+            <stroke android:width="1.5dp" android:color="@color/te_orange" />
+        </shape>
+    </item>
+</layer-list>

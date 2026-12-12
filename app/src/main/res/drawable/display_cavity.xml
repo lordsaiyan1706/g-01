@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:enterFadeDuration="40" android:exitFadeDuration="180">
+    <item android:state_pressed="true" android:drawable="@drawable/display_cavity_down" />
+    <item android:drawable="@drawable/display_cavity_up" />
+</selector>

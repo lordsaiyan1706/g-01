@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Physical key travel: quick 2dp drop on press, a slightly slower settle on release. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <objectAnimator android:duration="45"
+            android:interpolator="@android:interpolator/decelerate_quad"
+            android:propertyName="translationY" android:valueTo="2dp" android:valueType="floatType" />
+    </item>
+    <item>
+        <objectAnimator android:duration="140"
+            android:interpolator="@android:interpolator/decelerate_cubic"
+            android:propertyName="translationY" android:valueTo="0dp" android:valueType="floatType" />
+    </item>
+</selector>

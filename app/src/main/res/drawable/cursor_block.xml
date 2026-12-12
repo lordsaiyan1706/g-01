@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Display cursor: a narrow orange bar, like a lit column on the matrix. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <size android:width="1.6dp" />
+    <solid android:color="@color/te_orange" />
+</shape>

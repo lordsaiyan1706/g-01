@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Recessed black display window: shaded upper lip, lit lower lip, deep inner top shadow. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <corners android:radius="10dp" />
+            <gradient android:angle="270" android:startColor="@color/display_lip_top"
+                android:endColor="@color/display_lip_bottom" />
+        </shape>
+    </item>
+    <item android:left="1.5dp" android:top="1.5dp" android:right="1.5dp" android:bottom="1.5dp">
+        <shape>
+            <corners android:radius="8.5dp" />
+            <gradient android:angle="270" android:startColor="@color/display_black_deep"
+                android:centerColor="@color/display_black_pressed" android:centerY="0.22"
+                android:endColor="#FF222220" />
+        </shape>
+    </item>
+</layer-list>

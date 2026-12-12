@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The search panel: the same instrument, docked above the keyboard, with a live display. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrim"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/panel_scrim">
+
+    <FrameLayout
+        android:id="@+id/panel"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/body_height"
+        android:layout_gravity="bottom"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginBottom="14dp"
+        android:background="@drawable/chassis"
+        android:clickable="true"
+        android:focusable="false">
+
+        <ImageView
+            android:layout_width="@dimen/screw_size"
+            android:layout_height="@dimen/screw_size"
+            android:layout_gravity="start|center_vertical"
+            android:layout_marginStart="10dp"
+            android:layout_marginBottom="6dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/screw" />
+
+        <ImageView
+            android:layout_width="@dimen/screw_size"
+            android:layout_height="@dimen/screw_size"
+            android:layout_gravity="end|center_vertical"
+            android:layout_marginEnd="10dp"
+            android:layout_marginBottom="6dp"
+            android:importantForAccessibility="no"
+            android:rotation="68"
+            android:src="@drawable/screw" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/body_pad_h"
+            android:paddingEnd="@dimen/body_pad_h"
+            android:paddingBottom="6dp">
+
+            <FrameLayout
+                android:id="@+id/display"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/display_height"
+                android:layout_weight="1"
+                android:background="@drawable/display_cavity_up">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingStart="11dp"
+                    android:paddingEnd="6dp">
+
+                    <ImageView
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_dot_search" />
+
+                    <EditText
+                        android:id="@+id/input"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginStart="7dp"
+                        android:background="@null"
+                        android:fontFamily="@font/dot_matrix"
+                        android:gravity="center_vertical"
+                        android:hint="@string/search_hint"
+                        android:imeOptions="actionSearch|flagNoExtractUi"
+                        android:importantForAutofill="no"
+                        android:inputType="text"
+                        android:maxLines="1"
+                        android:paddingTop="2dp"
+                        android:textColor="@color/display_text"
+                        android:textColorHint="#FF9C9A95"
+                        android:textCursorDrawable="@drawable/cursor_block"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/key_lens"
+                android:layout_width="48dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="5dp"
+                android:clickable="true"
+                android:contentDescription="@string/cd_lens"
+                android:focusable="true">
+
+                <ImageView
+                    android:layout_width="10dp"
+                    android:layout_height="10dp"
+                    android:layout_gravity="top|center_horizontal"
+                    android:layout_marginTop="1dp"
+                    android:importantForAccessibility="no"
+                    android:background="@drawable/led_off" />
+
+                <!-- Static well + skirt; the cap below travels on press and covers the skirt. -->
+                <FrameLayout
+                    android:layout_width="@dimen/key_size"
+                    android:layout_height="@dimen/key_size"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="3dp"
+                    android:background="@drawable/key_base_light"
+                    android:duplicateParentState="true">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginStart="4.5dp"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginEnd="4.5dp"
+                        android:layout_marginBottom="6.5dp"
+                        android:background="@drawable/key_face_light"
+                        android:duplicateParentState="true"
+                        android:importantForAccessibility="no"
+                        android:padding="8dp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/ic_lens"
+                        android:stateListAnimator="@animator/key_press" />
+                </FrameLayout>
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/key_voice"
+                android:layout_width="48dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="-4dp"
+                android:clickable="true"
+                android:contentDescription="@string/cd_voice"
+                android:focusable="true">
+
+                <ImageView
+                    android:layout_width="10dp"
+                    android:layout_height="10dp"
+                    android:layout_gravity="top|center_horizontal"
+                    android:layout_marginTop="1dp"
+                    android:importantForAccessibility="no"
+                    android:background="@drawable/led_orange" />
+
+                <!-- Static well + skirt; the cap below travels on press and covers the skirt. -->
+                <FrameLayout
+                    android:layout_width="@dimen/key_size"
+                    android:layout_height="@dimen/key_size"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="3dp"
+                    android:background="@drawable/key_base_orange"
+                    android:duplicateParentState="true">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginStart="4.5dp"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginEnd="4.5dp"
+                        android:layout_marginBottom="6.5dp"
+                        android:background="@drawable/key_face_orange"
+                        android:duplicateParentState="true"
+                        android:importantForAccessibility="no"
+                        android:padding="8dp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/ic_mic"
+                        android:stateListAnimator="@animator/key_press" />
+                </FrameLayout>
+            </FrameLayout>
+
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

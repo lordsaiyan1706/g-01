@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Medium (250-340dp): compact identity, no grille. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/body_height"
+        android:layout_gravity="center_vertical"
+        android:background="@drawable/chassis">
+
+        <ImageView
+            android:layout_width="@dimen/screw_size"
+            android:layout_height="@dimen/screw_size"
+            android:layout_gravity="start|center_vertical"
+            android:layout_marginStart="10dp"
+            android:layout_marginBottom="6dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/screw" />
+
+        <ImageView
+            android:layout_width="@dimen/screw_size"
+            android:layout_height="@dimen/screw_size"
+            android:layout_gravity="end|center_vertical"
+            android:layout_marginEnd="10dp"
+            android:layout_marginBottom="6dp"
+            android:importantForAccessibility="no"
+            android:rotation="68"
+            android:src="@drawable/screw" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/body_pad_h"
+            android:paddingEnd="@dimen/body_pad_h"
+            android:paddingBottom="6dp">
+
+            <!-- Identity block (tap: open Google) -->
+            <LinearLayout
+                android:id="@+id/brand"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/cd_brand"
+                android:gravity="start|center_vertical"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="17dp"
+                        android:layout_height="17dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_g" />
+
+                    <ImageView
+                        android:layout_width="11dp"
+                        android:layout_height="7dp"
+                        android:layout_marginStart="4dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_chevrons" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="2dp"
+                android:layout_height="36dp"
+                android:layout_marginStart="9dp"
+                android:layout_marginEnd="7dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/separator" />
+
+            <!-- Recessed display (tap: type a search). Full-height touch target. -->
+            <FrameLayout
+                android:id="@+id/search_field"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:contentDescription="@string/cd_search_field"
+                android:focusable="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/display_height"
+                    android:layout_gravity="center_vertical"
+                    android:background="@drawable/display_cavity"
+                    android:duplicateParentState="true"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingStart="11dp"
+                    android:paddingEnd="8dp">
+
+                    <ImageView
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_dot_search" />
+
+                    <!-- Matrix scale: text keeps its dot pitch and is cropped, like a real LCD. -->
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="10dp"
+                        android:layout_marginStart="9dp"
+                        android:layout_marginTop="1dp"
+                        android:importantForAccessibility="no"
+                        android:scaleType="matrix"
+                        android:src="@drawable/display_placeholder" />
+                </LinearLayout>
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/btn_lens"
+                android:layout_width="48dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="5dp"
+                android:contentDescription="@string/cd_lens"
+                android:focusable="true">
+
+                <ImageView
+                    android:layout_width="10dp"
+                    android:layout_height="10dp"
+                    android:layout_gravity="top|center_horizontal"
+                    android:layout_marginTop="1dp"
+                    android:importantForAccessibility="no"
+                    android:background="@drawable/led_off" />
+
+                <ImageView
+                    android:layout_width="@dimen/key_size"
+                    android:layout_height="@dimen/key_size"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="3dp"
+                    android:duplicateParentState="true"
+                    android:importantForAccessibility="no"
+                    android:background="@drawable/btn_lens" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/btn_voice"
+                android:layout_width="48dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="-4dp"
+                android:contentDescription="@string/cd_voice"
+                android:focusable="true">
+
+                <ImageView
+                    android:layout_width="10dp"
+                    android:layout_height="10dp"
+                    android:layout_gravity="top|center_horizontal"
+                    android:layout_marginTop="1dp"
+                    android:importantForAccessibility="no"
+                    android:background="@drawable/led_orange" />
+
+                <ImageView
+                    android:layout_width="@dimen/key_size"
+                    android:layout_height="@dimen/key_size"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="3dp"
+                    android:duplicateParentState="true"
+                    android:importantForAccessibility="no"
+                    android:background="@drawable/btn_voice" />
+            </FrameLayout>
+
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

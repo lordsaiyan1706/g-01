@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Unlit indicator: dark lens seated in a pressed bezel. Sized by its ImageView (10dp). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center" android:width="6dp" android:height="6dp">
+        <shape android:shape="oval">
+            <gradient android:angle="270" android:startColor="#FF8F8A81" android:endColor="#FFFFFFFF" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:width="4.6dp" android:height="4.6dp">
+        <shape android:shape="oval">
+            <gradient android:type="radial" android:gradientRadius="60%"
+                android:centerX="0.4" android:centerY="0.35"
+                android:startColor="#FF3A3834" android:endColor="@color/led_off" />
+        </shape>
+    </item>
+</layer-list>

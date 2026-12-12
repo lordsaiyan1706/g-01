@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Search Instrument</string>
+    <string name="widget_label">Search Instrument</string>
+    <string name="widget_description">A tiny hardware search instrument for Google Search, Lens and voice.</string>
+
+    <string name="brand_search">SEARCH</string>
+    <string name="brand_google">GOOGLE</string>
+    <string name="search_hint">Search Google....</string>
+
+    <string name="cd_search_field">Search Google. Double-tap to type a search.</string>
+    <string name="cd_lens">Search with Google Lens</string>
+    <string name="cd_voice">Search Google by voice</string>
+    <string name="cd_brand">Open Google</string>
+    <string name="cd_search_input">Search query</string>
+
+    <string name="toast_no_lens">Google Lens isn\'t available. Opening image search.</string>
+    <string name="toast_no_voice">No voice search is available on this device.</string>
+    <string name="toast_no_browser">No app can open web search results.</string>
+
+    <string name="main_title">SEARCH INSTRUMENT</string>
+    <string name="main_subtitle">HOME-SCREEN WIDGET · MODEL G-01</string>
+    <string name="main_add">PLACE ON HOME SCREEN</string>
+    <string name="main_add_unsupported">Long-press your home screen, choose Widgets, and find Search Instrument.</string>
+    <string name="main_results_in">RESULTS OPEN IN</string>
+    <string name="main_target_google">GOOGLE APP</string>
+    <string name="main_target_browser">BROWSER</string>
+    <string name="main_status">STATUS</string>
+    <string name="status_ok">OK</string>
+    <string name="status_fallback">FALLBACK</string>
+    <string name="status_google">GOOGLE APP</string>
+    <string name="status_lens">LENS</string>
+    <string name="status_voice">VOICE</string>
+</resources>

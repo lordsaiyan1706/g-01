@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Body is 64dp tall plus 6dp of cast shadow beneath it. -->
+    <dimen name="body_height">70dp</dimen>
+    <dimen name="body_pad_h">22dp</dimen>
+    <dimen name="display_height">36dp</dimen>
+    <dimen name="key_size">44dp</dimen>
+    <dimen name="screw_size">8dp</dimen>
+</resources>

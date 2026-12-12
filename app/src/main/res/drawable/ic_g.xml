@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Monochrome geometric "G", printed in ink on the chassis. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="20dp" android:height="20dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="@color/ink" android:strokeWidth="4.3"
+        android:strokeLineCap="butt" android:strokeLineJoin="miter"
+        android:pathData="M17.65,6.9A7.6,7.6 0 1,0 19.6,12L12.2,12" />
+</vector>

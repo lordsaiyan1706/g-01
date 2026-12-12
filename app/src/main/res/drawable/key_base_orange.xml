@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 44dp key well: socket cut into the chassis and the key's dark skirt. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="3dp" android:top="3dp" android:right="3dp" android:bottom="3dp">
+        <shape>
+            <corners android:radius="10dp" />
+            <gradient android:angle="270" android:startColor="@color/socket_top"
+                android:endColor="@color/socket_bottom" />
+        </shape>
+    </item>
+    <item android:left="4.5dp" android:top="5dp" android:right="4.5dp" android:bottom="3.5dp">
+        <shape>
+            <corners android:radius="8.5dp" />
+            <solid android:color="@color/key_orange_side" />
+        </shape>
+    </item>
+</layer-list>

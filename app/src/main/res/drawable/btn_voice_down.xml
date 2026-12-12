@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/key_base_orange" />
+    <item android:left="4.5dp" android:top="6dp" android:right="4.5dp" android:bottom="4.5dp"
+        android:drawable="@drawable/key_face_orange_down" />
+    <item android:left="4.5dp" android:top="6dp" android:right="4.5dp" android:bottom="4.5dp"
+        android:gravity="center" android:width="19dp" android:height="19dp"
+        android:drawable="@drawable/ic_mic" />
+</layer-list>
