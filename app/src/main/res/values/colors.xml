@@ -40,7 +40,6 @@
     <color name="display_black_deep">#FF000000</color>
     <color name="display_black_pressed">#FF1A1A19</color>
     <color name="display_text">#FFE9E7E1</color>
-    <color name="display_hint">#FFE9E7E1</color>
 
     <color name="te_orange">#FFF2622A</color>
     <color name="led_orange_core">#FFFFC38F</color>

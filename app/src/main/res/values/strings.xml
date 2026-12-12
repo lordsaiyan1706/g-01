@@ -12,7 +12,6 @@
     <string name="cd_lens">Search with Google Lens</string>
     <string name="cd_voice">Search Google by voice</string>
     <string name="cd_brand">Open Google</string>
-    <string name="cd_search_input">Search query</string>
 
     <string name="toast_no_lens">Google Lens isn\'t available. Opening image search.</string>
     <string name="toast_no_voice">No voice search is available on this device.</string>

@@ -1,7 +1,9 @@
 package dev.instrument.search
 
 import android.animation.ObjectAnimator
+import android.annotation.SuppressLint
 import android.app.Activity
+import android.content.Intent
 import android.os.Build
 import android.os.Bundle
 import android.view.HapticFeedbackConstants
@@ -48,7 +50,7 @@ class SearchActivity : Activity() {
         physicalKey(findViewById(R.id.key_voice)) {
             // Voice from the panel: Google voice search, else the system recognizer via the trampoline.
             if (!GoogleActions.voiceDirect(this)) {
-                startActivity(android.content.Intent(this, ActionActivity::class.java)
+                startActivity(Intent(this, ActionActivity::class.java)
                     .setAction(ActionActivity.ACTION_VOICE))
             }
             finish()
@@ -92,7 +94,11 @@ class SearchActivity : Activity() {
         view.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS)
     }
 
-    /** Haptic tick on key-down (the cap's travel is the XML StateListAnimator). */
+    /**
+     * Haptic tick on key-down (the cap's travel is the XML StateListAnimator). The listener
+     * returns false, so clicks, and accessibility's performClick, still go through onClick.
+     */
+    @SuppressLint("ClickableViewAccessibility")
     private fun physicalKey(key: View, onClick: () -> Unit) {
         key.setOnTouchListener { v, e ->
             if (e.actionMasked == MotionEvent.ACTION_DOWN) {

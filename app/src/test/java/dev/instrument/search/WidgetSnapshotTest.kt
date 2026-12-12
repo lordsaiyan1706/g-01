@@ -40,6 +40,20 @@ class WidgetSnapshotTest {
         paparazzi.snapshot(root)
     }
 
+    /** Source for res/drawable-nodpi/widget_preview.png (widget picker before Android 12). */
+    @Test fun pickerPreview_onBlack() = paparazzi.snapshot(pickerPreview(Color.BLACK))
+
+    @Test fun pickerPreview_onWhite() = paparazzi.snapshot(pickerPreview(Color.WHITE))
+
+    /** tools/make_preview.py mattes the black/white pair into a transparent PNG. */
+    private fun pickerPreview(bg: Int): View {
+        val d = paparazzi.context.resources.displayMetrics.density
+        val root = FrameLayout(paparazzi.context).apply { setBackgroundColor(bg) }
+        val widget = LayoutInflater.from(paparazzi.context).inflate(R.layout.widget_full, root, false)
+        root.addView(widget, FrameLayout.LayoutParams((360 * d).toInt(), (72 * d).toInt()))
+        return root
+    }
+
     @Test fun searchPanel() {
         val d = paparazzi.context.resources.displayMetrics.density
         val root = FrameLayout(paparazzi.context)
